@@ -1,0 +1,8 @@
+# vercel.json - Full-stack configuration for Vercel Deployment
+
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index.js" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
