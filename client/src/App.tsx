@@ -1,10 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
-import { supabase } from './supabaseClient';
 import { 
-  Sparkles, Calendar, Clock, ShoppingBag, Phone, Mail, 
-  MapPin, CheckCircle, Star, Lock, LogOut, ShoppingCart, Trash2, Plus, Minus, X,
-  Eye, TrendingUp, Users, DollarSign, Package, AlertCircle, ShieldCheck, UserPlus, ArrowRight, MessageCircle, ChevronLeft, ChevronRight, Upload, Video, Image as ImageIcon, MessageSquare, ThumbsUp, UserCheck, Send, CheckSquare
+  Sparkles, Phone, MapPin, CheckCircle, Star, LogOut, ShoppingCart, Trash2, Plus, Minus, X,
+  ShieldCheck, ArrowRight, ChevronLeft, ChevronRight, MessageSquare
 } from 'lucide-react';
 
 const API_BASE = 'http://localhost:5000/api';
